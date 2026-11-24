@@ -354,8 +354,7 @@
       "createdAt": "2026-11-24T10:21:55.089Z",
       "updatedAt": "2026-11-24T10:21:55.089Z",
       "publishedFp": "7b337ccf24af3426fe5af71c03a6ce9d432d481a",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     },
     {
       "id": "5bf0a9c9a61127a915cef583",
@@ -391,8 +390,7 @@
       "createdAt": "2026-11-24T10:21:55.235Z",
       "updatedAt": "2026-11-24T10:21:55.235Z",
       "publishedFp": "2aeb242aaa6d311aa24bae4905ab65753b99e7b6",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     }
   ],
   "files": [
@@ -870,6 +868,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-11-24T10:21:58.045Z",
+        "level": "ok",
+        "title": "Tokyo Closet — Opening and Running a Vintage Shop",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
+      {
+        "at": "2026-11-24T10:21:57.819Z",
+        "level": "ok",
+        "title": "ScholarSecretary",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
       {
         "at": "2026-11-24T10:21:55.237Z",
         "level": "ok",
