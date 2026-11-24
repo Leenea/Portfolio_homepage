@@ -319,6 +319,80 @@
       "updatedAt": "2026-11-20T04:22:16.864Z",
       "publishedFp": "ab8500efb53838d1f6582ab519bcac1cca5bf089",
       "pendingWriteback": false
+    },
+    {
+      "id": "ffefd541da4f3122f463c617",
+      "slug": "scholar-secretary",
+      "category": "ideas",
+      "sub": "service",
+      "title": "ScholarSecretary",
+      "summary": "A scholarship manager for university students that matches eligibility, tracks applications and deadlines, and reviews application essays in one place.",
+      "context": "Personal idea project. Started as a Python (Streamlit) prototype, then rebuilt as a single static HTML file that runs entirely in the browser.",
+      "role": "Idea, Service planning, Prototype development",
+      "result": "Working demo. Not tested with real users yet.",
+      "body": "ScholarSecretary is a prototype for university students who juggle several scholarship notices at once.\n\nWhat it does:\n\n• Eligibility and fit: each notice is checked against the student's GPA, income bracket and residence, and gets a pass/fail result with a fit score.\n• Application tracking: statuses from preparing to awarded, with a donut chart showing how much of the semester's tuition is covered.\n• Smart filtering: once confirmed awards cover tuition, tuition-type notices are hidden and living-cost and work-study notices come first.\n• Calendar: a 12-month grid of deadlines for the notices being tracked.\n• Essay review: recommended keywords, strengths and concrete ways to improve, based on the chosen notice.\n• Community: tips and reviews with search and category filters.\n\nNotes on the demo: all scholarships, deadlines, amounts and eligibility rules are sample data, and the essay review in this web version is rule-based and runs in the browser. Everything the visitor enters stays in their own browser.",
+      "coverFileId": null,
+      "thumbFileId": null,
+      "audioFileId": null,
+      "galleryFileIds": [],
+      "links": [
+        {
+          "label": "Try the demo",
+          "url": "https://scholarship-app-cm2.pages.dev/"
+        }
+      ],
+      "isPublic": true,
+      "isFeatured": false,
+      "sort": 0,
+      "privateNotes": "",
+      "logs": [],
+      "attachmentFileIds": [],
+      "notionPageId": "422f55c59f3a81a09bd9cdd21277a1b4",
+      "firstPublishedAt": "2026-11-24T10:21:55.089Z",
+      "lastPublishedAt": "2026-11-24T10:21:55.089Z",
+      "publishedVersion": 1,
+      "createdAt": "2026-11-24T10:21:55.089Z",
+      "updatedAt": "2026-11-24T10:21:55.089Z",
+      "publishedFp": "7b337ccf24af3426fe5af71c03a6ce9d432d481a",
+      "pendingWriteback": true,
+      "publishWarnings": []
+    },
+    {
+      "id": "5bf0a9c9a61127a915cef583",
+      "slug": "tokyo-closet",
+      "category": "work",
+      "sub": "",
+      "title": "Tokyo Closet — Opening and Running a Vintage Shop",
+      "summary": "Started as a part-timer at Vintage Fashion Factory, then opened and ran its Bucheon branch, Tokyo Closet, on my own — from near-zero sales to a stable store.",
+      "context": "Vintage Fashion Factory (Yongin HQ) · Tokyo Closet branch (Bucheon), Oct 2024 – Oct 2026",
+      "role": "Store Manager, Visual Merchandising, Social Media, Content Creator, Inventory & Sales Tracking",
+      "result": "Weekend sales up to ₩1M/day · 1.26M total reel views",
+      "body": "I started as a part-timer at Vintage Fashion Factory, a Japanese vintage clothing store in Mohyeon, Yongin, around October 2024, and became a full-time staff member in 2025.\n\nIn June 2025 the company opened a branch, Tokyo Closet, in the basement of NC Sopung Mall at Sangdong Station, Bucheon. I prepared the opening myself — painting, setting up the floor, receiving and sorting stock, and launching the Instagram account — and then ran the store on my own: customer service, store management, displays, and all of the promotion on Instagram and Karrot.\n\nThe first two months brought almost no sales. By winter 2025 the store hit ₩1M in a single weekend day, and it settled at over ₩300K on weekdays and around ₩600K on weekends.\n\nMost of the growth came through content. I made 28 Instagram reels starting June 2025 — couple looks, baseball jerseys, autumn knits, padded jackets — and 25 of them reached about 1.26M views in total. The top reels were the Tokyo Closet intro \"Where is it?\" (410K), the Yongin store's \"One piece for ₩5,000?\" (348K), and others at 302K, 128K and 19K. The account grew to 973 followers.\n\nI also ran two paid ads: one in July 2025 (19K views, 690 profile visits, ₩77,833 spent) and an opening-event ad in August 2025 (10K views, 205 profile visits, ₩68,173 spent). Besides reels, I made a magazine-style post series (\"Tokyo Closet Magazine\" No. 1, July 2025), new-arrival posts, and bilingual Korean/Japanese sale posters.\n\nBehind the counter, I wrote the store's daily operations manual — opening routine, cleaning, story uploads, and a colored-sticker tag system for age-based discounts. I ran a full inventory count in October 2025 (3,395 pieces: 1,323 men's and 2,072 women's), kept daily sales-by-category logs, built a monthly sales template, and tracked about 100 online listings with their listed price, actual price, fees and margin.\n\nTokyo Closet closed at the end of October 2026, and my time there ended with it.",
+      "coverFileId": null,
+      "thumbFileId": null,
+      "audioFileId": null,
+      "galleryFileIds": [],
+      "links": [
+        {
+          "label": "Instagram @tokyocloset_vff",
+          "url": "https://www.instagram.com/tokyocloset_vff/"
+        }
+      ],
+      "isPublic": true,
+      "isFeatured": true,
+      "sort": 0,
+      "privateNotes": "",
+      "logs": [],
+      "attachmentFileIds": [],
+      "notionPageId": "422f55c59f3a8198b17cf2971e1c5c93",
+      "firstPublishedAt": "2026-11-24T10:21:55.235Z",
+      "lastPublishedAt": "2026-11-24T10:21:55.235Z",
+      "publishedVersion": 1,
+      "createdAt": "2026-11-24T10:21:55.235Z",
+      "updatedAt": "2026-11-24T10:21:55.235Z",
+      "publishedFp": "2aeb242aaa6d311aa24bae4905ab65753b99e7b6",
+      "pendingWriteback": true,
+      "publishWarnings": []
     }
   ],
   "files": [
@@ -796,6 +870,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-11-24T10:21:55.237Z",
+        "level": "ok",
+        "title": "Tokyo Closet — Opening and Running a Vintage Shop",
+        "msg": "v1 공개 (/w/tokyo-closet)"
+      },
+      {
+        "at": "2026-11-24T10:21:55.090Z",
+        "level": "ok",
+        "title": "ScholarSecretary",
+        "msg": "v1 공개 (/w/scholar-secretary)"
+      },
       {
         "at": "2026-11-20T04:22:19.998Z",
         "level": "ok",
