@@ -358,8 +358,7 @@
       "createdAt": "2026-11-24T10:21:55.089Z",
       "updatedAt": "2026-11-28T13:25:40.868Z",
       "publishedFp": "f555214899317c21ccfe131fa733bb16ff2ab9d2",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     },
     {
       "id": "5bf0a9c9a61127a915cef583",
@@ -435,8 +434,7 @@
       "createdAt": "2026-11-28T13:25:40.768Z",
       "updatedAt": "2026-11-28T13:25:40.768Z",
       "publishedFp": "0bd1d25f1807a3f93a405dbc7c01f111b67dfa43",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     }
   ],
   "files": [
@@ -914,6 +912,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-11-28T13:25:45.136Z",
+        "level": "ok",
+        "title": "ScholarSecretary 2.1",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
+      {
+        "at": "2026-11-28T13:25:44.536Z",
+        "level": "ok",
+        "title": "ScholarSecretary 1.0",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
       {
         "at": "2026-11-28T13:25:40.869Z",
         "level": "ok",
