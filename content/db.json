@@ -325,12 +325,12 @@
       "slug": "scholar-secretary",
       "category": "ideas",
       "sub": "service",
-      "title": "ScholarSecretary",
+      "title": "ScholarSecretary 1.0",
       "summary": "A scholarship manager for university students that matches eligibility, tracks applications and deadlines, and reviews application essays in one place.",
-      "context": "Personal idea project. Started as a Python (Streamlit) prototype, then rebuilt as a single static HTML file that runs entirely in the browser.",
+      "context": "Personal idea project. Started as a Python (Streamlit) prototype, then rebuilt as a single static HTML file that runs entirely in the browser. Continued as version 2.1, a separate site with official sources and a knowledge graph.",
       "role": "Idea, Service planning, Prototype development",
       "result": "Working demo. Not tested with real users yet.",
-      "body": "ScholarSecretary is a prototype for university students who juggle several scholarship notices at once.\n\nWhat it does:\n\n• Eligibility and fit: each notice is checked against the student's GPA, income bracket and residence, and gets a pass/fail result with a fit score.\n• Application tracking: statuses from preparing to awarded, with a donut chart showing how much of the semester's tuition is covered.\n• Smart filtering: once confirmed awards cover tuition, tuition-type notices are hidden and living-cost and work-study notices come first.\n• Calendar: a 12-month grid of deadlines for the notices being tracked.\n• Essay review: recommended keywords, strengths and concrete ways to improve, based on the chosen notice.\n• Community: tips and reviews with search and category filters.\n\nNotes on the demo: all scholarships, deadlines, amounts and eligibility rules are sample data, and the essay review in this web version is rule-based and runs in the browser. Everything the visitor enters stays in their own browser.",
+      "body": "ScholarSecretary is a prototype for university students who juggle several scholarship notices at once. This is version 1.0, which uses sample data. Version 2.1, which answers from official sources with a knowledge graph, is linked below.\n\nWhat it does:\n\n• Eligibility and fit: each notice is checked against the student's GPA, income bracket and residence, and gets a pass/fail result with a fit score.\n• Application tracking: statuses from preparing to awarded, with a donut chart showing how much of the semester's tuition is covered.\n• Smart filtering: once confirmed awards cover tuition, tuition-type notices are hidden and living-cost and work-study notices come first.\n• Calendar: a 12-month grid of deadlines for the notices being tracked.\n• Essay review: recommended keywords, strengths and concrete ways to improve, based on the chosen notice.\n• Community: tips and reviews with search and category filters.\n\nNotes on the demo: all scholarships, deadlines, amounts and eligibility rules are sample data, and the essay review in this web version is rule-based and runs in the browser. Everything the visitor enters stays in their own browser.",
       "coverFileId": null,
       "thumbFileId": null,
       "audioFileId": null,
@@ -339,6 +339,10 @@
         {
           "label": "Try the demo",
           "url": "https://scholarship-app-cm2.pages.dev/"
+        },
+        {
+          "label": "Version 2.1 (official sources + knowledge graph)",
+          "url": "https://scholar-secretary-v2.lnh-hello-world.workers.dev/"
         }
       ],
       "isPublic": true,
@@ -349,12 +353,13 @@
       "attachmentFileIds": [],
       "notionPageId": "422f55c59f3a81a09bd9cdd21277a1b4",
       "firstPublishedAt": "2026-11-24T10:21:55.089Z",
-      "lastPublishedAt": "2026-11-24T10:21:55.089Z",
-      "publishedVersion": 1,
+      "lastPublishedAt": "2026-11-28T13:25:40.868Z",
+      "publishedVersion": 2,
       "createdAt": "2026-11-24T10:21:55.089Z",
-      "updatedAt": "2026-11-24T10:21:55.089Z",
-      "publishedFp": "7b337ccf24af3426fe5af71c03a6ce9d432d481a",
-      "pendingWriteback": false
+      "updatedAt": "2026-11-28T13:25:40.868Z",
+      "publishedFp": "f555214899317c21ccfe131fa733bb16ff2ab9d2",
+      "pendingWriteback": true,
+      "publishWarnings": []
     },
     {
       "id": "5bf0a9c9a61127a915cef583",
@@ -391,6 +396,47 @@
       "updatedAt": "2026-11-24T10:21:55.235Z",
       "publishedFp": "2aeb242aaa6d311aa24bae4905ab65753b99e7b6",
       "pendingWriteback": false
+    },
+    {
+      "id": "da9329a0a2d9789cfa1ab939",
+      "slug": "scholar-secretary-v2",
+      "category": "ideas",
+      "sub": "service",
+      "title": "ScholarSecretary 2.1",
+      "summary": "Version 2.1 of ScholarSecretary: answers scholarship questions from summaries of 13 official notices, using a knowledge graph and document search, and shows search-only and search + ontology answers side by side.",
+      "context": "AI course assignment at HUFS (2026 fall, 'Upgrade your app with ontology and RAG'). Built on version 1.0 as a separate site; version 1.0 stays online unchanged.",
+      "role": "Idea, Service planning, Data collection, Development with AI assistance",
+      "result": "Public demo on the Cloudflare Workers free plan. In a fixed test of 4 questions run 3 times each, adding the knowledge graph scored higher on 3 questions and search alone was enough for the 4th (self-made rubric, not an official grade). Not tested with real users yet.",
+      "body": "ScholarSecretary 2.1 continues the 1.0 prototype. Version 1.0 used sample scholarships; 2.1 answers questions from official sources and shows where each answer comes from.\n\nWhat's new in 2.1:\n\n• Official sources: summaries of 13 public scholarship notices and guides, split into 37 searchable sections, each linked to the original page.\n• Knowledge graph: 100 entities (scholarships, notices, campuses, regions, eligibility conditions, exceptions, required documents, rules) connected by 165 links of 16 types, shown in an interactive graph with search, filters and node details.\n• Answer comparison: the same question is answered twice with the same model, once with document search only and once with search plus graph reasoning, side by side with the sources each answer actually cited.\n• Scholarship chatbot: facts computed by rules from the graph (application periods, campus, semester and grade exceptions, residence on the notice date, tuition limits, conditional documents) come first; the AI explanation comes second, with a warning that it can be wrong.\n• Mobile layout and a page that explains the data sources and how the service was built.\n\nWhat I learned: the graph helped most when the answer depended on conditions and exceptions, such as campus, the number of registered semesters, residence on the notice date or the tuition cap. For a simple question about when and how to apply, document search alone was enough.\n\nNotes: the sources are summaries, not the full notices, so applicants should check the original page before applying. All test profiles are fictional. The service runs on the free plan at no cost.",
+      "coverFileId": null,
+      "thumbFileId": null,
+      "audioFileId": null,
+      "galleryFileIds": [],
+      "links": [
+        {
+          "label": "Try version 2.1",
+          "url": "https://scholar-secretary-v2.lnh-hello-world.workers.dev/"
+        },
+        {
+          "label": "Version 1.0 demo",
+          "url": "https://scholarship-app-cm2.pages.dev/"
+        }
+      ],
+      "isPublic": true,
+      "isFeatured": false,
+      "sort": 0,
+      "privateNotes": "",
+      "logs": [],
+      "attachmentFileIds": [],
+      "notionPageId": "426f55c59f3a81249be4d99d713d3e84",
+      "firstPublishedAt": "2026-11-28T13:25:40.768Z",
+      "lastPublishedAt": "2026-11-28T13:25:40.768Z",
+      "publishedVersion": 1,
+      "createdAt": "2026-11-28T13:25:40.768Z",
+      "updatedAt": "2026-11-28T13:25:40.768Z",
+      "publishedFp": "0bd1d25f1807a3f93a405dbc7c01f111b67dfa43",
+      "pendingWriteback": true,
+      "publishWarnings": []
     }
   ],
   "files": [
@@ -868,6 +914,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-11-28T13:25:40.869Z",
+        "level": "ok",
+        "title": "ScholarSecretary 1.0",
+        "msg": "v2 공개 (/w/scholar-secretary)"
+      },
+      {
+        "at": "2026-11-28T13:25:40.770Z",
+        "level": "ok",
+        "title": "ScholarSecretary 2.1",
+        "msg": "v1 공개 (/w/scholar-secretary-v2)"
+      },
       {
         "at": "2026-11-24T10:21:58.045Z",
         "level": "ok",
