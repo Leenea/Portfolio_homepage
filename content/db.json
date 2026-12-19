@@ -43,8 +43,7 @@
       "lastPublishedAt": "2026-12-19T15:01:35.829Z",
       "publishedVersion": 3,
       "publishedFp": "59d6127d6fbf172a3510d922bb7a8f281ea04bee",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     },
     {
       "id": "4c2c098881b50e0f05fb702f",
@@ -323,8 +322,7 @@
       "createdAt": "2026-11-20T04:22:16.864Z",
       "updatedAt": "2026-12-19T15:01:35.653Z",
       "publishedFp": "30a87dc2b210843032f8a131885ec7633fefd9ad",
-      "pendingWriteback": true,
-      "publishWarnings": []
+      "pendingWriteback": false
     },
     {
       "id": "ffefd541da4f3122f463c617",
@@ -918,6 +916,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-12-19T15:01:38.071Z",
+        "level": "ok",
+        "title": "Global Connect",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
+      {
+        "at": "2026-12-19T15:01:37.702Z",
+        "level": "ok",
+        "title": "Gachitayong",
+        "msg": "노션에 발행 결과를 적었어요."
+      },
       {
         "at": "2026-12-19T15:01:35.830Z",
         "level": "ok",
