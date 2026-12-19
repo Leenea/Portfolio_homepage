@@ -28,22 +28,23 @@
         }
       ],
       "isPublic": true,
-      "isFeatured": true,
+      "isFeatured": false,
       "sort": 0,
       "privateNotes": "",
       "logs": [],
       "attachmentFileIds": [],
       "createdAt": "2026-11-11T11:47:12.486Z",
-      "updatedAt": "2026-11-17T11:43:34.267Z",
+      "updatedAt": "2026-12-19T15:01:35.829Z",
       "sub": "hackathons",
       "thumbFileId": null,
       "audioFileId": null,
       "notionPageId": "416f55c59f3a817e974fcc8fdcb493d6",
       "firstPublishedAt": "2026-11-12T14:57:45.051Z",
-      "lastPublishedAt": "2026-11-17T11:43:34.267Z",
-      "publishedVersion": 2,
-      "publishedFp": "1f8f3649c7b77f3be96358966a1d6ad8fdd2cf7f",
-      "pendingWriteback": false
+      "lastPublishedAt": "2026-12-19T15:01:35.829Z",
+      "publishedVersion": 3,
+      "publishedFp": "59d6127d6fbf172a3510d922bb7a8f281ea04bee",
+      "pendingWriteback": true,
+      "publishWarnings": []
     },
     {
       "id": "4c2c098881b50e0f05fb702f",
@@ -286,39 +287,44 @@
       "category": "competitions",
       "sub": "startup",
       "title": "Global Connect",
-      "summary": "A local settlement service that connects international students and residents with Korean neighbors, everyday help and foreigner-friendly shops in the Mohyeon area.",
+      "summary": "Innovation Award winner. A local settlement platform that connects international students at HUFS Global Campus with Korean students, everyday help and foreigner-friendly shops in Mohyeon.",
       "context": "Topic 3 (Settlement support for international students and foreign residents) · 2nd G-Anchor Startup Idea Competition, Hankuk University of Foreign Studies",
-      "role": "Problem research, Service planning, Prototype development, Pitch deck design",
-      "result": "Results pending",
-      "body": "Built as an entry for Topic 3 (settlement support for international students and foreign residents) of the 2nd G-Anchor Startup Idea Competition at Hankuk University of Foreign Studies.\n\nSettling into a small college town takes both information — visas, banking, healthcare, housing — and people to ask. Global Connect is not just a social app: it gives settlement support the same weight as meetups.\n\nIt connects four parts: Meet & Chat for everyday meetups and a multilingual community, Living for practical guides with sources and check dates, Help for everyday requests like a bank visit, and Global Friendly for local shops with language support. Local merchants gain new customers and meeting places — a benefit still to be validated through interviews.\n\nThe prototype is live, but all meetups, people and shops shown are demo data. Translation, real-time chat and partner shops have not been verified, and the service does not provide medical, legal or visa-agency services.",
-      "coverFileId": "914fe4556527a516f8b66951",
+      "role": "Problem research, Service planning, Prototype development, Pitch deck design, Final pitch",
+      "result": "Innovation Award (Topic 3) at the final round of the 2nd G-Anchor Startup Idea Competition, HUFS, Dec 7, 2026. One of 15 finalists from 272 participants.",
+      "body": "Won the Innovation Award in Topic 3 (settlement support for international students and foreign residents) at the 2nd G-Anchor Startup Idea Competition, Hankuk University of Foreign Studies. 272 students entered, 15 projects reached the final round, and judges scored problem discovery, solution and presentation. I entered alone and handled the research, planning, prototype, pitch deck and the final pitch.\n\nThe problem started with a simple question: what if I were an international student at the Global Campus in Mohyeon? Korea hosts 307,464 international students, up 21% in a year, and three in four name language as their main difficulty. Yongin alone has 4,206, but the city's support center is downtown and focused on counseling. Near campus, whether the issue is alien registration, a bank account, a clinic or a lease, the shared problem is having no one to ask. Korean students want to make international friends too, but lack a reason and a way to start.\n\nGlobal Connect puts relationships first and lets help follow. Meet offers casual meetups by date, place, language and size. Chat keeps the conversation going with translation shown next to the original message. Help starts with remote support such as filling out forms or booking a clinic, with in-person help planned for later. Living gives step-by-step guides for nine procedures with links to official sources and check dates. Global Friendly lists local shops with language support and meeting space. It does not replace official services like 1345 or HiKorea. It connects to them and fills the small gaps before and after.\n\nThe growth plan goes from 100 students at the Global Campus to 1,000 people in Mohyeon and then 10,000 across university towns in Gyeonggi, while infrastructure cost per user falls from about ₩700 to ₩30. Students and shops are never charged. Funding moves from startup grants to local government settlement programs and university partnerships.\n\nThe prototype is live, but all meetups, people and shops shown are demo data. It has not been tested with real users yet, and it does not provide medical, legal or visa-agency services.",
+      "coverFileId": "1e07dd311faaf001047f203b",
       "thumbFileId": null,
       "audioFileId": null,
       "galleryFileIds": [
-        "0a90af649dfafd28b68f5927",
-        "722dde99d47ee9748155ab51",
-        "1f7ebf59256e95c6680a7bb3"
+        "614a0539d6c70e10518a671b",
+        "87b14b47d6e82bd7de50cd8e",
+        "b23c534952d6194c40bbefdf"
       ],
       "links": [
         {
           "label": "Try the prototype",
           "url": "https://global-connect-steel.vercel.app/"
+        },
+        {
+          "label": "Competition news (HUFS G-Anchor)",
+          "url": "https://g-anchor.hufs.ac.kr/rise/17327/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGcmlzZSUyRjMxMDMlMkYyNzYzNDQlMkZhcnRjbFZpZXcuZG8lM0Y%3D"
         }
       ],
       "isPublic": true,
-      "isFeatured": false,
+      "isFeatured": true,
       "sort": 0,
       "privateNotes": "",
       "logs": [],
       "attachmentFileIds": [],
       "notionPageId": "41ef55c59f3a81adb771f4f6a5cb9048",
       "firstPublishedAt": "2026-11-20T04:22:16.864Z",
-      "lastPublishedAt": "2026-11-20T04:22:16.864Z",
-      "publishedVersion": 1,
+      "lastPublishedAt": "2026-12-19T15:01:35.653Z",
+      "publishedVersion": 2,
       "createdAt": "2026-11-20T04:22:16.864Z",
-      "updatedAt": "2026-11-20T04:22:16.864Z",
-      "publishedFp": "ab8500efb53838d1f6582ab519bcac1cca5bf089",
-      "pendingWriteback": false
+      "updatedAt": "2026-12-19T15:01:35.653Z",
+      "publishedFp": "30a87dc2b210843032f8a131885ec7633fefd9ad",
+      "pendingWriteback": true,
+      "publishWarnings": []
     },
     {
       "id": "ffefd541da4f3122f463c617",
@@ -583,40 +589,40 @@
       "createdAt": "2026-11-20T04:22:16.150Z"
     },
     {
-      "id": "914fe4556527a516f8b66951",
+      "id": "1e07dd311faaf001047f203b",
       "itemId": "d895dc4731e3f7dfb548cce9",
       "kind": "cover",
       "name": "global-connect-cover.jpg",
       "mime": "image/jpeg",
       "size": 332623,
-      "createdAt": "2026-11-20T04:22:16.864Z"
+      "createdAt": "2026-12-19T15:01:35.653Z"
     },
     {
-      "id": "0a90af649dfafd28b68f5927",
+      "id": "614a0539d6c70e10518a671b",
       "itemId": "d895dc4731e3f7dfb548cce9",
       "kind": "gallery",
       "name": "global-connect-1.jpg",
       "mime": "image/jpeg",
       "size": 368475,
-      "createdAt": "2026-11-20T04:22:16.864Z"
+      "createdAt": "2026-12-19T15:01:35.653Z"
     },
     {
-      "id": "722dde99d47ee9748155ab51",
+      "id": "87b14b47d6e82bd7de50cd8e",
       "itemId": "d895dc4731e3f7dfb548cce9",
       "kind": "gallery",
       "name": "global-connect-2.jpg",
       "mime": "image/jpeg",
       "size": 332623,
-      "createdAt": "2026-11-20T04:22:16.864Z"
+      "createdAt": "2026-12-19T15:01:35.653Z"
     },
     {
-      "id": "1f7ebf59256e95c6680a7bb3",
+      "id": "b23c534952d6194c40bbefdf",
       "itemId": "d895dc4731e3f7dfb548cce9",
       "kind": "gallery",
       "name": "global-connect-3.jpg",
       "mime": "image/jpeg",
       "size": 296834,
-      "createdAt": "2026-11-20T04:22:16.864Z"
+      "createdAt": "2026-12-19T15:01:35.653Z"
     }
   ],
   "categories": {
@@ -912,6 +918,18 @@
     "lastRunAt": null,
     "lastOkAt": null,
     "log": [
+      {
+        "at": "2026-12-19T15:01:35.830Z",
+        "level": "ok",
+        "title": "Gachitayong",
+        "msg": "v3 공개 (/w/gachitayong)"
+      },
+      {
+        "at": "2026-12-19T15:01:35.654Z",
+        "level": "ok",
+        "title": "Global Connect",
+        "msg": "v2 공개 (/w/global-connect)"
+      },
       {
         "at": "2026-11-28T13:25:45.136Z",
         "level": "ok",
